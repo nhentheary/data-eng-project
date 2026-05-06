@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Environment
+.env
+
+# dbt
+dbt/logs/
+dbt/target/
+dbt/*.backup
+
+# Airflow
+logs/
+airflow/logs/
+
+# Mac
+.DS_Store
+
+# Docker
+postgres-db-volume/
